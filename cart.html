@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — PetShop</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <a href="index.html" class="logo">PetShop</a>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="cart.html">Корзина</a>
+            <a href="login.html">Войти</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container cart-container">
+    <h1>Корзина товаров</h1>
+
+    <div id="cartItems">
+        <p>Загрузка корзины...</p>
+    </div>
+
+    <div class="cart-summary">
+        <h2>Итого: <span id="cartTotal">0 ₽</span></h2>
+        <button id="checkoutButton" class="auth-button">
+            Оформить заказ
+        </button>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 PetShop. Все права защищены.</p>
+    </div>
+</footer>
+
+<script src="js/cart.js"></script>
+
+</body>
+</html>

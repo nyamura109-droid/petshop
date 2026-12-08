@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров - PetShop</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <a href="index.html" class="logo">PetShop</a>
+
+        <nav class="navigation">
+            <a href="index.html">Главная</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="orders.html">Мои заказы</a>
+            <a href="cart.html">Корзина</a>
+        </nav>
+
+        <div class="header-buttons">
+            <a href="login.html" class="login-button">Войти</a>
+            <a href="register.html" class="register-button">Регистрация</a>
+        </div>
+    </div>
+</header>
+
+<main class="container catalog">
+    <h1>Каталог товаров</h1>
+    <p class="catalog-description">
+        Выберите необходимые товары для своего питомца
+    </p>
+
+    <div class="catalog-controls">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Поиск товаров..."
+        >
+
+        <select id="categoryFilter">
+            <option value="">Все категории</option>
+            <option value="Для собак">Для собак</option>
+            <option value="Для кошек">Для кошек</option>
+            <option value="Для птиц">Для птиц</option>
+            <option value="Для грызунов">Для грызунов</option>
+        </select>
+    </div>
+
+    <div id="productsContainer" class="products-grid">
+        <p>Загрузка товаров...</p>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 PetShop. Интернет-магазин зоотоваров.</p>
+    </div>
+</footer>
+
+<script src="js/catalog.js"></script>
+
+</body>
+</html>
